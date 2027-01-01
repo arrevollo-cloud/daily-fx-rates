@@ -1,18 +1,18 @@
 {
-  "updated": "2027-01-01 02:22",
+  "updated": "2027-01-01 09:59",
   "today": {
     "EUR/USD": 1.06,
-    "USD/BOB Parallel": 11.97,
-    "USD/BOB Referencial": 11.86
+    "USD/BOB Parallel": 11.95,
+    "USD/BOB Referencial": 11.9
   },
   "weekly_avg": {
     "EUR/USD": 1.07,
     "USD/BOB Parallel": 11.96,
-    "USD/BOB Referencial": 11.75
+    "USD/BOB Referencial": 11.76
   },
   "monthly_avg": {
     "EUR/USD": 1.06,
-    "USD/BOB Parallel": 11.97,
-    "USD/BOB Referencial": 11.86
+    "USD/BOB Parallel": 11.96,
+    "USD/BOB Referencial": 11.88
   }
 }
